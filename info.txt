@@ -1,0 +1,7 @@
+Nombre: Christopher Dahrry
+Carrera: Ingenieria en sistemas
+Edad: 17 años
+Fecha: 03/04/2026
+
+Hobby: Escuchar musica
+Meta profesional: Ser un gran ingeniero
